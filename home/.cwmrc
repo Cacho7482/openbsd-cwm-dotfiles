@@ -1,0 +1,204 @@
+# ==========================================
+# WINDOW BEHAVIOR
+# ==========================================
+
+# Automatically add new windows to the current group
+sticky yes
+
+# Snap windows to edges
+snapdist 4
+
+# Window gaps
+gap 0 0 0 0
+
+
+# ==========================================
+# COLORS AND FONT
+# ==========================================
+
+color inactiveborder "#282828"
+color activeborder "#fbf1c7"
+
+fontname "mono:pixelsize=13:style=semicondensed"
+
+
+# ==========================================
+# KEYBINDINGS
+# ==========================================
+
+# Remove all default keybindings
+unbind-key all
+
+# 4 = Super (Windows key)
+# S = Shift
+# C = Control
+# M = Alt
+
+
+# ------------------------------------------
+# TERMINAL AND APPLICATIONS
+# ------------------------------------------
+
+# Super + Enter = st (simple terminal)
+bind-key 4-Return st
+
+# Super + D = Rofi application launcher
+bind-key 4-d 'rofi -show drun'
+
+# Super + R = CWM command menu
+bind-key 4-r menu-cmd
+
+# Super + / = window menu
+bind-key 4-slash menu-window
+
+
+# ------------------------------------------
+# WINDOW MANAGEMENT
+# ------------------------------------------
+
+# Super + Backspace = hide window
+bind-key 4-BackSpace window-hide
+
+# Super + Down = lower window
+bind-key 4-Down window-lower
+
+# Super + Up = raise window
+bind-key 4-Up window-raise
+
+# Super + Tab = cycle windows
+bind-key 4-Tab window-cycle
+bind-key M-Tab window-cycle
+
+# Super/Alt + Shift + Tab = reverse cycle
+bind-key 4S-Tab window-rcycle
+bind-key MS-Tab window-rcycle
+
+# Super + Q = close window
+bind-key 4-q window-close
+
+# Super + N = label window
+bind-key 4-n window-menu-label
+
+
+# ------------------------------------------
+# GROUPS (VIRTUAL DESKTOPS)
+# ------------------------------------------
+
+# Super + Number = show group
+bind-key 4-1 group-only-1
+bind-key 4-2 group-only-2
+bind-key 4-3 group-only-3
+bind-key 4-4 group-only-4
+bind-key 4-5 group-only-5
+bind-key 4-6 group-only-6
+bind-key 4-7 group-only-7
+bind-key 4-8 group-only-8
+bind-key 4-9 group-only-9
+
+# Super + Shift + Number = move window to group
+bind-key 4S-1 window-movetogroup-1
+bind-key 4S-2 window-movetogroup-2
+bind-key 4S-3 window-movetogroup-3
+bind-key 4S-4 window-movetogroup-4
+bind-key 4S-5 window-movetogroup-5
+bind-key 4S-6 window-movetogroup-6
+bind-key 4S-7 window-movetogroup-7
+bind-key 4S-8 window-movetogroup-8
+bind-key 4S-9 window-movetogroup-9
+
+# Super + A = show all groups
+bind-key 4-a group-toggle-all
+
+# Super + G = toggle window group membership
+bind-key 4-g window-group
+
+# Super + Right/Left = cycle groups
+bind-key 4-Right group-cycle
+bind-key 4-Left group-rcycle
+
+# Super + Shift + S = stick window to all groups
+bind-key 4S-s window-stick
+
+
+# ------------------------------------------
+# WINDOW SIZE AND POSITION
+# ------------------------------------------
+
+# Super + F = fullscreen
+bind-key 4-f window-fullscreen
+
+# Super + M = maximize
+bind-key 4-m window-maximize
+
+# Super + Equal = vertical maximize
+bind-key 4-equal window-vmaximize
+
+# Super + Shift + Equal = horizontal maximize
+bind-key 4S-equal window-hmaximize
+
+# Super + H/J/K/L = move window
+bind-key 4-h window-move-left-big
+bind-key 4-j window-move-down-big
+bind-key 4-k window-move-up-big
+bind-key 4-l window-move-right-big
+
+# Super + Shift + H/J/K/L = resize window
+bind-key 4S-h window-resize-left-big
+bind-key 4S-j window-resize-down-big
+bind-key 4S-k window-resize-up-big
+bind-key 4S-l window-resize-right-big
+
+# Super + V = vertical tiling
+bind-key 4-v window-vtile
+
+# Super + S = horizontal tiling
+bind-key 4-s window-htile
+
+
+# ------------------------------------------
+# CWM SESSION
+# ------------------------------------------
+
+# Super + Shift + R = restart CWM
+bind-key 4S-r restart
+
+# Super + Shift + Q = quit CWM
+bind-key 4S-q quit
+
+
+# ==========================================
+# MOUSE
+# ==========================================
+
+# Remove default mouse actions
+unbind-mouse M-1
+unbind-mouse CM-1
+unbind-mouse M-2
+unbind-mouse M-3
+unbind-mouse CMS-3
+
+# Super + Left click = move window
+bind-mouse 4-1 window-move
+
+# Super + Right click = resize window
+bind-mouse 4-3 window-resize
+
+# Super + Middle click = lower window
+bind-mouse 4-2 window-lower
+
+# Super + Shift + Middle click = hide window
+bind-mouse 4S-2 window-hide
+
+
+# ==========================================
+# AUTOGROUP
+# ==========================================
+
+autogroup 1 "qutebrowser"
+
+
+# ==========================================
+# COMMAND MENU
+# ==========================================
+# command nitrogen nitrogen (lo dejo asi por las dudas)
+

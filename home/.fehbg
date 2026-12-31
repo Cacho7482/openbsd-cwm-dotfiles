@@ -1,0 +1,2 @@
+#!/bin/sh
+feh --no-fehbg --bg-center '/home/nacho/Downloads/wallhaven-3qrdr6_1920x1080.png' 
