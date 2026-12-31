@@ -1,0 +1,16 @@
+﻿# Paquetes (instalar con doas pkg_add)
+# Nota: st tiene dos sabores; usar: doas pkg_add -I st--scrollback
+amd-firmware
+btop
+catclock
+dconf
+feh
+git
+gmake
+nano
+quirks
+rofi
+st--scrollback
+
+# Binario aparte (no viene de pkg_add)
+# pfetch -> copiar bin/pfetch a /usr/local/bin/pfetch

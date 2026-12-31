@@ -1,0 +1,3 @@
+# Backups generados por backup.sh (se guardan aparte del repo)
+backups/
+*.tar.gz
