@@ -1,4 +1,4 @@
-﻿# Dotfiles CWM (OpenBSD)
+# Dotfiles CWM (OpenBSD)
 
 Repo personal con mis dotfiles/configs de CWM en OpenBSD, más un instalador.
 
@@ -15,7 +15,7 @@ Repo personal con mis dotfiles/configs de CWM en OpenBSD, más un instalador.
 ## Instalación (en OpenBSD, como `nacho`)
 
 ```sh
-git clone <TU_REPO> ~/dotfiles-cwm
+git clone https://github.com/Cacho7482/openbsd-cwm-dotfiles.git ~/dotfiles-cwm
 cd ~/dotfiles-cwm
 chmod +x install.sh backup.sh
 ./install.sh
