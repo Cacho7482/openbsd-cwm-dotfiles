@@ -1,4 +1,4 @@
-﻿# Paquetes (instalar con doas pkg_add)
+# Paquetes (instalar con doas pkg_add)
 # Nota: st tiene dos sabores; usar: doas pkg_add -I st--scrollback
 amd-firmware
 btop

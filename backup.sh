@@ -1,4 +1,4 @@
-﻿#!/bin/sh
+#!/bin/sh
 # backup.sh - Backup APARTE del instalador
 # Genera un .tar.gz con:
 #   - packages.txt (lista de paquetes a instalar)

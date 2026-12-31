@@ -1,4 +1,4 @@
-﻿#!/bin/sh
+#!/bin/sh
 # install.sh - Instalador de dotfiles CWM/OpenBSD (paquetes + configs)
 # Ejecutar como usuario normal (ej: nacho). Los pasos privilegiados usan doas.
 # Uso:
